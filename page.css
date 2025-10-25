@@ -1,0 +1,317 @@
+/* Body & Global */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at top, #1a0000 0%, #0b0000 80%);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* Section Titles */
+.section-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #ff4b4b;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* Events Grid */
+.events-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  max-width: 1200px;
+  width: 100%;
+  margin-bottom: 50px;
+}
+
+@media (min-width: 768px) { .events-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1024px) { .events-grid { grid-template-columns: repeat(4, 1fr); } }
+
+/* Event Cards */
+.event-card {
+  background: rgba(40, 0, 0, 0.85);
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(255,0,0,0.3);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 35px rgba(255,0,0,0.6);
+}
+
+.event-card h4 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #ff4b4b;
+  margin-bottom: 10px;
+}
+
+.event-card p {
+  font-size: 0.9rem;
+  color: #ddd;
+  margin-bottom: 15px;
+}
+
+.event-card button {
+  padding: 8px 16px;
+  background: #ff0000;
+  border: none;
+  border-radius: 12px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.event-card button:hover { background: #cc0000; }
+
+/* Chief Guest Card */
+.guest-card {
+  background: rgba(20,0,0,0.85);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 40px rgba(255,0,0,0.25);
+  max-width: 480px;
+  text-align: center;
+  margin-bottom: 50px;
+  position: relative;
+}
+
+.guest-logo {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ff1a1a, #800000);
+  margin: 0 auto 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 48px;
+  font-weight: 800;
+  color: #fff;
+  box-shadow: 0 0 25px rgba(255,0,0,0.6);
+  position: relative;
+}
+
+.guest-logo::after {
+  content: '?';
+  font-size: 58px;
+  color: rgba(255,255,255,0.9);
+  text-shadow: 0 0 10px rgba(255,0,0,0.8);
+}
+
+/* Highlights */
+.highlights {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.highlight-box {
+  background: rgba(255,0,0,0.12);
+  border: 1px solid rgba(255,0,0,0.3);
+  border-radius: 12px;
+  padding: 10px 16px;
+  font-size: 13px;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 0 12px rgba(255,0,0,0.2);
+  transition: 0.3s ease;
+}
+
+.highlight-box:hover {
+  background: rgba(255,0,0,0.3);
+  transform: translateY(-3px);
+  box-shadow: 0 0 18px rgba(255,0,0,0.4);
+}
+
+.highlight-main {
+  margin-top: 20px;
+  display: inline-block;
+  padding: 10px 22px;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #ff0000, #660000);
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  box-shadow: 0 0 20px rgba(255,0,0,0.5);
+}
+
+@media (max-width: 500px) { 
+  .guest-card { padding: 25px; } 
+  .guest-logo { width: 100px; height: 100px; font-size: 26px; } 
+}
+
+/* Body & Global */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at top, #1a0000 0%, #0b0000 80%);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* Section Titles */
+.section-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #ff4b4b;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* Events Grid */
+.events-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  max-width: 1200px;
+  width: 100%;
+  margin-bottom: 50px;
+}
+
+@media (min-width: 768px) {
+  .events-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .events-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Story Card */
+.story-card {
+    background-color: #220000;
+    border: 1px solid #ff0033;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 30px auto;
+    max-width: 800px;
+    color: #fff;
+    box-shadow: 0 0 20px rgba(255,0,51,0.4);
+}
+
+.story-card h3 {
+    font-size: 2rem;
+    color: #ff0033;
+    margin-bottom: 20px;
+    text-align: center;
+    text-shadow: 0 0 10px #ff5577;
+}
+
+.story-point {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    padding-left: 15px;
+    position: relative;
+}
+
+.story-point::before {
+    content: '•';
+    color: #ff0033;
+    position: absolute;
+    left: 0;
+    font-size: 1.2rem;
+}
+
+/* Mission Buttons */
+.mission-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.mission-buttons button {
+    background-color: #ff0033;
+    color: #fff;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.mission-buttons button:hover {
+    background-color: #ff5577;
+    transform: translateY(-2px);
+    box-shadow: 0 0 15px rgba(255,85,119,0.6);
+}
+
+/* Feedback Wall */
+.feedback-wall {
+    background-color: #220000;
+    border: 1px solid #ff0033;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 40px auto;
+    max-width: 800px;
+    text-align: center;
+    color: #fff;
+    box-shadow: 0 0 20px rgba(255,0,51,0.4);
+}
+
+.feedback-wall h3 {
+    font-size: 2rem;
+    color: #ff0033;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px #ff5577;
+}
+
+.feedback-wall p {
+    font-size: 1rem;
+    margin-bottom: 25px;
+    line-height: 1.6;
+    color: #ddd;
+}
+
+.feedback-wall .feedback-button {
+    background-color: #ff0033;
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.feedback-wall .feedback-button:hover {
+    background-color: #ff5577;
+    box-shadow: 0 0 15px rgba(255,85,119,0.6);
+    transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .story-card, .feedback-wall {
+        padding: 20px;
+        margin: 25px 10px;
+    }
+
+    .story-card h3, .feedback-wall h3 {
+        font-size: 1.8rem;
+    }
+
+    .mission-buttons button, .feedback-wall .feedback-button {
+        flex: 1 1 100%;
+    }
+}

@@ -1,0 +1,113 @@
+body {
+    font-family: "Poppins", sans-serif;
+    overflow-x: hidden;
+    cursor: url('spider-web.png') 0 0, auto; /* Custom cursor */
+    scroll-behavior: smooth;
+}
+.hero-font {
+    font-family: "Anton", sans-serif;
+    letter-spacing: 3px;
+}
+#bgVideo {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    opacity: 0.9;
+}
+.overlay {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8));
+    backdrop-filter: blur(3px);
+}
+/* Enhanced Alignment: Button styles */
+.btn-venom {
+    background: linear-gradient(90deg, #d30004, #7f1d1d);
+    transition: all 0.3s ease-in-out;
+}
+.btn-venom:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(220, 38, 38, 0.7);
+}
+.nav-link {
+    transition: all 0.3s ease;
+}
+.nav-link:hover {
+    color: #ef4444;
+}
+.mobile-menu {
+    transition: max-height 0.4s ease-in-out;
+}
+.transparent-text {
+    color: rgba(255, 255, 255, 0.85);
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+}
+/* ===== Carousel Styles (complex 3D positioning) ===== */
+#carousel {
+    perspective: 1200px;
+    position: relative;
+    height: 500px;
+}
+.carousel-card {
+    position: absolute;
+    width: 320px;
+    height: 400px;
+    background: #111;
+    border: 3px solid #dc2626;
+    border-radius: 1.5rem;
+    padding: 1rem;
+    box-shadow: 0 0 25px rgba(220, 38, 38, 0.4);
+    transition: all 0.8s ease;
+    opacity: 0.5;
+    transform: scale(0.8);
+    filter: blur(3px);
+}
+.carousel-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 1rem;
+    margin-bottom: 1rem;
+}
+.carousel-card h3 {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: white;
+}
+.carousel-card.active {
+    opacity: 1;
+    filter: blur(0);
+    transform: scale(1);
+    z-index: 10;
+}
+.carousel-card.left {
+    transform: translateX(-280px) scale(0.85);
+    opacity: 0.8;
+    filter: blur(2px);
+    z-index: 5;
+}
+.carousel-card.right {
+    transform: translateX(280px) scale(0.85);
+    opacity: 0.8;
+    filter: blur(2px);
+    z-index: 5;
+}
+.carousel-card.far-left {
+    transform: translateX(-550px) scale(0.7);
+    opacity: 0.3;
+}
+.carousel-card.far-right {
+    transform: translateX(550px) scale(0.7);
+    opacity: 0.3;
+}
+/* General section layout */
+section {
+    position: relative;
+    z-index: 1;
+}
+#events {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}

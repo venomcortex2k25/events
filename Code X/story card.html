@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FireArena Story</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #0d0d0d;
+      color: #fff;
+    }
+
+    .story-section {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      padding: 60px 10%;
+      background: radial-gradient(circle at center, #1a0000, #000);
+    }
+
+    .story-card {
+      background: linear-gradient(145deg, #1a1a1a, #000);
+      border: 2px solid #ff0000;
+      border-radius: 20px;
+      box-shadow: 0 0 25px rgba(255, 0, 0, 0.3);
+      overflow: hidden;
+      max-width: 400px;
+      transition: 0.4s ease-in-out;
+      cursor: pointer;
+    }
+
+    .story-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 40px rgba(255, 0, 0, 0.5);
+    }
+
+    .story-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-bottom: 2px solid #ff0000;
+      transition: 0.4s ease;
+      filter: brightness(0.8);
+    }
+
+    .story-card:hover img {
+      filter: brightness(1);
+    }
+
+    .story-content {
+      padding: 20px;
+      text-align: center;
+    }
+
+    .story-content h2 {
+      font-size: 1.8rem;
+      color: #ff1a1a;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 15px;
+    }
+
+    .story-content p {
+      font-size: 1rem;
+      color: #e0e0e0;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+      .story-section {
+        flex-direction: column;
+        padding: 40px 5%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="story-section">
+    <div class="story-card">
+      <img src="firearena-bg.jpg" alt="FireArena Story Background">
+      <div class="story-content">
+        <h2>FireArena: Symbiote Strike</h2>
+        <p>
+          In a secret Garena lab, a digital virus fused with human instinct —
+          creating the <b>Symbiote Soldier</b>. Now, warriors enter the <b>FireArena</b>,
+          where flames meet fangs and survival means controlling the bond before
+          it consumes you. Are you ready to fight the fire… or fuel it? 🕸️🔥
+        </p>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
